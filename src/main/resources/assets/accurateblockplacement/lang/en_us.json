@@ -12,5 +12,7 @@
   "text.autoconfig.accurateblockplacement.option.confirmation": "Confirmation on Toggle",
   "text.autoconfig.accurateblockplacement.option.confirmationType": "Confirmation Type",
   "text.autoconfig.accurateblockplacement.option.confirmationType.CHAT": "Chat",
-  "text.autoconfig.accurateblockplacement.option.confirmationType.HUD": "HUD"
+  "text.autoconfig.accurateblockplacement.option.confirmationType.HUD": "HUD",
+  "modmenu.nameTranslation.accurateblockplacement": "Accurate Block Placement",
+  "modmenu.descriptionTranslation.accurateblockplacement": "Build at super speed with your bare hands!"
 }
